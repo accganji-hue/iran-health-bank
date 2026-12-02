@@ -1,0 +1,7 @@
+{
+  "appId": "ir.healthbank.app",
+  "appName": "بانک جامع سلامت ایران",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {"androidScheme": "https"}
+}
