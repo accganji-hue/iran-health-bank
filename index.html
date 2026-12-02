@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0878df"><meta name="description" content="بانک جامع سلامت ایران؛ جست‌وجوی پزشکان و مراکز درمانی">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<title>همراه سلامت | بانک جامع سلامت ایران</title>
+</head>
+<body>
+<header class="hero">
+ <div class="brand"><div class="brandmark">♥<i>⌁</i></div><div><h1>بانک جامع سلامت ایران</h1><p>پزشک، مرکز درمانی و خدمات سلامت</p></div><button id="installBtn" class="install hidden">نصب برنامه</button></div>
+ <div class="searchbar"><span class="pin">⌕</span><input id="q" type="search" placeholder="نام پزشک، تخصص، مرکز یا شهر را وارد کنید..."><button id="clearBtn" aria-label="پاک کردن">×</button></div>
+ <div class="subbar"><span>📍 <b id="cityLabel">همه شهرها</b></span><button id="locateBtn">مراکز نزدیک من</button><select id="citySelect" aria-label="انتخاب شهر"><option value="">همه شهرها</option></select></div>
+</header>
+<main>
+ <section class="category-grid" id="categories">
+  <button data-kind="doctor" class="category"><span>🩺</span><b>پزشکان</b></button>
+  <button data-kind="بیمارستان" class="category"><span>🏥</span><b>بیمارستان‌ها</b></button>
+  <button data-kind="درمانگاه" class="category"><span>🏨</span><b>درمانگاه‌ها</b></button>
+  <button data-kind="داروخانه" class="category"><span>💊</span><b>داروخانه‌ها</b></button>
+  <button data-kind="آزمایشگاه" class="category"><span>🧪</span><b>آزمایشگاه‌ها</b></button>
+  <button data-kind="تصویربرداری" class="category"><span>🩻</span><b>تصویربرداری</b></button>
+  <button data-kind="دندان" class="category"><span>🦷</span><b>دندان‌پزشکی</b></button>
+  <button data-kind="فیزیوتراپی" class="category"><span>🧑‍🦽</span><b>توان‌بخشی</b></button>
+ </section>
+ <section class="panel symptoms"><div class="section-title"><h2>جست‌وجو بر اساس تخصص یا مشکل</h2><span>راهنمای یافتن خدمت، نه تشخیص پزشکی</span></div><div class="chips">
+  <button data-term="قلب">❤️ قلب و عروق</button><button data-term="سردرد">🧠 سردرد و مغز و اعصاب</button><button data-term="پوست">🌸 پوست و مو</button><button data-term="گوارش">🍃 گوارش</button><button data-term="چشم">👁 چشم‌پزشکی</button><button data-term="ارتوپدی">🦴 استخوان و مفاصل</button><button data-term="زنان">🩷 زنان</button>
+ </div></section>
+ <section class="panel results-panel" id="resultsSection"><div class="section-title"><h2 id="resultHeading">پزشکان و مراکز منتخب</h2><span id="resultCount">در حال بارگذاری…</span></div><div id="results" class="results"></div><button id="moreBtn" class="more hidden">نمایش نتایج بیشتر</button></section>
+ <section class="panel stats-panel"><div class="section-title"><h2>آمار بانک اطلاعاتی</h2><span>بر اساس فایل پیوست‌شده</span></div><div class="stats"><div><strong id="doctorCount">—</strong><small>پزشک و حرفه‌مند</small></div><div><strong id="facilityCount">—</strong><small>مرکز درمانی</small></div><div><strong id="locationCount">—</strong><small>محل فعالیت پزشک</small></div></div></section>
+ <section class="quality"><b>درباره دقت اطلاعات</b><p>این نسخه بر پایه داده‌های فایل ارسالی ساخته شده است. همه رکوردها تأیید نهایی نشده‌اند؛ اطلاعات ناقص، قدیمی یا فاقد مختصات ممکن است وجود داشته باشد. نمایش یک رکورد به معنی تأیید فعالیت فعلی یا صلاحیت حرفه‌ای نیست. برای اطلاعات قطعی با مرکز یا مرجع رسمی تماس بگیرید.</p></section>
+</main>
+<nav class="bottom-nav"><button class="active" data-nav="home"><span>⌂</span><small>خانه</small></button><button data-nav="search"><span>⌕</span><small>جست‌وجو</small></button><button id="navNear"><span>⌖</span><small>نزدیک من</small></button><button data-nav="stats"><span>▤</span><small>آمار بانک</small></button></nav>
+<div id="detail" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-backdrop" id="modalClose"></div><article class="detail-card"><button class="close" id="closeDetail">×</button><div id="detailContent"></div></article></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
